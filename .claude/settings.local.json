@@ -7,7 +7,8 @@
       "Bash(curl:*)",
       "Bash(docker exec:*)",
       "Bash(tree:*)",
-      "Bash(docker ps:*)"
+      "Bash(docker ps:*)",
+      "Bash(dir /b \"E:\\\\02. workspace\\\\recommendation-engine\\\\*.md\")"
     ]
   }
 }
