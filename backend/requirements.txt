@@ -1,0 +1,26 @@
+# FastAPI
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Database
+sqlalchemy[asyncio]==2.0.25
+asyncpg==0.29.0
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# Validation
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# ML/Recommendation
+numpy==1.26.3
+pandas==2.1.4
+scikit-learn==1.4.0
+scipy==1.12.0
+# lightfm==1.17  # 윈도우 빌드 이슈로 제외
+joblib==1.3.2
+
+# Utilities
+python-dotenv==1.0.0
+httpx==0.26.0

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "Bash(python scripts/seed_sample_data.py:*)",
+      "Bash(pip install:*)",
+      "Bash(curl:*)",
+      "Bash(docker exec:*)",
+      "Bash(tree:*)",
+      "Bash(docker ps:*)"
+    ]
+  }
+}
